@@ -4,7 +4,7 @@
  "generated": "2026-12-08",
  "benchmark": {
   "repo": "https://github.com/wdecoster/TR-Benchmarking",
-  "commit": "2e8a321",
+  "commit": "91ab897",
   "catalog": {
    "id": "benchmark-catalog-v2",
    "loci": 43009,
