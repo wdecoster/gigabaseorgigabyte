@@ -13,13 +13,13 @@ The benchmark of [Aliyev et al. (Genome Biology, 2026)](https://doi.org/10.1186/
 I develop STRdust and inquiSTR. Both are run under the same rules as the other tools. The STRdust numbers below are a large improvement, and I used the benchmark to iterate and improve the tool.
 {{< /admonition >}}
 
-Everything here is HG002 (ONT R10, sup basecalls, about 30x from one flow cell, realigned and re-phased; all versions ran on this one input) against the [T2T HG002 assembly](https://github.com/marbl/hg002), on the paper's catalog of 43,009 loci (so not genome-wide). "Exact" is the share of truth loci where every allele has exactly the assembly length, and loci without a call count as wrong. Times are the median of three repetitions, one thread, chr20, on one laptop (three sessions with the same protocol, each with LongTR 1.2 as a check: 45 to 51 s; the three repetitions agreed within 12%): they say how versions compare, not how long a genome takes, and they are not the paper's times.
+Everything here is HG002 (ONT R10, sup basecalls, about 30x from one flow cell, realigned and re-phased; all versions ran on this one input) against the [T2T HG002 assembly](https://github.com/marbl/hg002), on the paper's catalog of 43,009 loci (so not genome-wide). "Exact" is the share of truth loci where every allele has exactly the assembly length, and loci without a call count as wrong. Times are the median of three repetitions, one thread, chr20, on one laptop (four sessions with the same protocol, each with LongTR 1.2 as a check: 45 to 51 s; the three repetitions agreed within 13%): they say how versions compare, not how long a genome takes, and they are not the paper's times.
 
 ## The table
 
 | Tool | Paper version | Now | Exact, all loci | Exact, STR (1 to 6 bp) | Chr20 time |
 |---|---|---|---|---|---|
-| ATaRVa | 0.5.0 | 0.7.1 | 96.5% to 96.2% | 85.4% to 84.9% | 237 s to 170 s |
+| ATaRVa | 0.5.0 | 0.10.0 | 96.5% to 97.1% | 85.4% to 86.8% | 237 s to 101 s |
 | LongTR | 1.2 | 1.2 | unchanged | unchanged | 45 s |
 | medaka tandem | 2.1.1 | 2.2.2 | 97.0%, identical | 88.0%, identical | 283 s to 60 s |
 | STRdust | 0.16.0 | 1.6.0 | 70.9% to 97.1% | 61.0% to 87.6% | 507 s to 23 s |
@@ -45,7 +45,7 @@ From the paper's 0.16.0 to the current 1.6.0, exact lengths over all loci went f
 ## What stands out
 
 - **STRdust and STRkit changed the most.** Over all loci STRdust gained the most (70.9% to 97.1%, +26.2 points) and STRkit slightly less (67.0% to 90.7%, +23.7 points); in the STR class and in run time STRdust moved most (61.0% to 87.6% exact, 8.5 minutes to 23 seconds on chr20). The paper's version also gave different calls from run to run (76% of VCF records identical between three repetitions on chr20, against 100% for 1.6.0). One caveat on which version the paper used: its Methods text and its Table 1 and code disagree on the STRdust version; I ran the 0.16.0 of the table.
-- **ATaRVa and medaka changed very little in length accuracy, but became faster.** ATaRVa lost 0.3 points over all loci and ran 28% faster; medaka's output is identical between the two versions on chr20 and on this sample, and it runs almost five times as fast. (The paper's medaka 2.1.1 only runs in a patched container, with a newer dependency than the release pinned; the identity is with that patched build.) Getting an old version to run again at all is a small example of why pinned containers matter for a benchmark that is meant to be rerun. At the sequence level ATaRVa did improve: the share of truth loci with exactly the assembly sequence went from 88.4% (0.5.0) to 95.9% (0.7.1).
+- **ATaRVa gained a little and became much faster; medaka only became faster.** ATaRVa gained 0.6 points over all loci (STR class: 85.4% to 86.8%) and runs 57% faster; medaka's output is identical between the two versions on chr20 and on this sample, and it runs almost five times as fast. (The paper's medaka 2.1.1 only runs in a patched container, with a newer dependency than the release pinned; the identity is with that patched build.) Getting an old version to run again at all is a small example of why pinned containers matter for a benchmark that is meant to be rerun. At the sequence level ATaRVa did improve: the share of truth loci with exactly the assembly sequence went from 88.4% (0.5.0) to 96.9% (0.10.0).
 - **STRkit: mostly a change in how many loci are called.** The paper's 0.24.2 called only 70% of the catalog (65% of the long-motif loci), so only 67% of truth loci were exactly right, although 96.6% of the alleles it did call were exact. Version 0.25.0 calls 94% of loci and gets 90.7% of truth loci exactly right, at the price of a slower run (62 s to 90 s on chr20).
 - **vamos improved moderately**: 94.9% to 96.3% over all loci, 84.6% to 88.0% for the STR class, and the call rate rose from 97.5% to 99.5%, with the same run time.
 - **LongTR has not changed** (1.2 in both).

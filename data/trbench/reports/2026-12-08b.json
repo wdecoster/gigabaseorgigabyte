@@ -1,0 +1,6743 @@
+{
+ "schema_version": 1,
+ "report_id": "2026-12-08b",
+ "generated": "2026-12-08b",
+ "benchmark": {
+  "repo": "https://github.com/wdecoster/TR-Benchmarking",
+  "commit": "8b01ca4",
+  "catalog": {
+   "id": "benchmark-catalog-v2",
+   "loci": 43009,
+   "description": "the benchmark paper's catalog: isolated loci sampled from TRExplorer (up to 1,000 per motif size) plus STRchive disease loci; not genome-wide"
+  },
+  "reference": "GRCh38 no-alt",
+  "input": {
+   "sample": "HG002",
+   "data": "ONT R10 sup basecalls, one flow cell, about 30x, realigned with minimap2 (-x lr:hq) and re-phased (DeepVariant + LongPhase)",
+   "truth": "T2T HG002 v1.1 assembly"
+  },
+  "classes": {
+   "str": "motif 1-6 bp",
+   "long": "motif > 6 bp"
+  }
+ },
+ "tools": [
+  {
+   "key": "atarva@0.10.0",
+   "tool": "atarva",
+   "label": "ATaRVa",
+   "version": "0.10.0",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "atarva@0.5.0",
+   "tool": "atarva",
+   "label": "ATaRVa",
+   "version": "0.5.0",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "atarva@0.7.1",
+   "tool": "atarva",
+   "label": "ATaRVa",
+   "version": "0.7.1",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "inquistr@0.33.0",
+   "tool": "inquistr",
+   "label": "inquiSTR",
+   "version": "0.33.0",
+   "output": "length-only",
+   "coi": true,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "longtr@1.2",
+   "tool": "longtr",
+   "label": "LongTR",
+   "version": "1.2",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "mahimahi@1.0.0",
+   "tool": "mahimahi",
+   "label": "mahi-mahi",
+   "version": "1.0.0",
+   "output": "length-only",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "medaka@2.1.1",
+   "tool": "medaka",
+   "label": "medaka tandem",
+   "version": "2.1.1",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "medaka@2.2.2",
+   "tool": "medaka",
+   "label": "medaka tandem",
+   "version": "2.2.2",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "strdust@0.16.0",
+   "tool": "strdust",
+   "label": "STRdust",
+   "version": "0.16.0",
+   "output": "sequence",
+   "coi": true,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "strdust@1.6.0",
+   "tool": "strdust",
+   "label": "STRdust",
+   "version": "1.6.0",
+   "output": "sequence",
+   "coi": true,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "strkit@0.24.2",
+   "tool": "strkit",
+   "label": "STRkit",
+   "version": "0.24.2",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "strkit@0.25.0",
+   "tool": "strkit",
+   "label": "STRkit",
+   "version": "0.25.0",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  },
+  {
+   "key": "vamos@3.0.5",
+   "tool": "vamos",
+   "label": "vamos",
+   "version": "3.0.5",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": true,
+   "modes": [
+    "default"
+   ],
+   "latest": false
+  },
+  {
+   "key": "vamos@3.1.1",
+   "tool": "vamos",
+   "label": "vamos",
+   "version": "3.1.1",
+   "output": "sequence",
+   "coi": false,
+   "legacy": false,
+   "paper_version": false,
+   "modes": [
+    "default"
+   ],
+   "latest": true
+  }
+ ],
+ "metric_defs": [
+  {
+   "id": "call_rate",
+   "label": "Call rate",
+   "description": "Share of catalog loci with a genotype. Loci a tool cannot take count as not called.",
+   "higher_is_better": true
+  },
+  {
+   "id": "exact_of_truth_loci",
+   "label": "Exact length, all truth loci",
+   "description": "Share of the loci with an assembly genotype where every called allele has exactly the assembly length. A locus without a call counts as wrong, so skipping hard loci cannot help.",
+   "higher_is_better": true
+  },
+  {
+   "id": "allele_exact",
+   "label": "Alleles exact length",
+   "description": "Of the alleles of called loci, the share with exactly the assembly length.",
+   "higher_is_better": true
+  },
+  {
+   "id": "allele_within_1bp",
+   "label": "Alleles within 1 bp",
+   "description": "Share of called alleles whose length is within 1 bp of the assembly allele.",
+   "higher_is_better": true
+  },
+  {
+   "id": "seq_exact_of_truth_loci",
+   "label": "Exact sequence, all truth loci",
+   "description": "Share of the loci with an assembly genotype where every called allele has exactly the assembly sequence. A locus without a call, or without a usable sequence, counts as wrong. Only tools that write allele sequences take part; the others have no value here.",
+   "higher_is_better": true
+  },
+  {
+   "id": "seq_close_of_truth_loci",
+   "label": "Sequence \u2265 95 % identical",
+   "description": "Like the exact sequence share, but a locus also counts when every called allele differs from the assembly allele by at most 5 % of its length (edit distance), which tolerates a few sequence errors. A locus without a call, or without a usable sequence, counts as wrong.",
+   "higher_is_better": true
+  },
+  {
+   "id": "mean_edit_distance",
+   "label": "Mean edit distance",
+   "description": "Mean edit distance (bp) between called and assembly allele sequences over the evaluated alleles. Only tools that write allele sequences take part.",
+   "higher_is_better": false,
+   "unit": "bp"
+  },
+  {
+   "id": "allele_gross_error",
+   "label": "Off by more than one motif",
+   "description": "Share of called alleles whose length differs from the assembly allele by more than the motif length (2 bp or more for a mononucleotide repeat, more than 50 bp for a 50 bp motif).",
+   "higher_is_better": false
+  }
+ ],
+ "metrics": [
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99539,
+   "n": 6069
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.90258,
+   "n": 6015
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.9327,
+   "n": 5998
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.97668,
+   "n": 5998
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02117,
+   "n": 5998
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98584,
+   "n": 36940
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98211,
+   "n": 36387
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99269,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99783,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00099,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98719,
+   "n": 43009
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97083,
+   "n": 42402
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98435,
+   "n": 42137
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99489,
+   "n": 42137
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00379,
+   "n": 42137
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99527,
+   "n": 5069
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98288,
+   "n": 5023
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.99153,
+   "n": 5008
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.99535,
+   "n": 5008
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00207,
+   "n": 5008
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98584,
+   "n": 36940
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98211,
+   "n": 36387
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99269,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99783,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00099,
+   "n": 36139
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98698,
+   "n": 42009
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9822,
+   "n": 41410
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99256,
+   "n": 41147
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99754,
+   "n": 41147
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00111,
+   "n": 41147
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.8349,
+   "n": 6069
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.82344,
+   "n": 6015
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.99155,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.99392,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00391,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99843,
+   "n": 36940
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.99096,
+   "n": 36387
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99448,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99715,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00122,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.97535,
+   "n": 43009
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96719,
+   "n": 42402
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99413,
+   "n": 41389
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99677,
+   "n": 41389
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00154,
+   "n": 41389
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99961,
+   "n": 5069
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98606,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.99155,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.99392,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00391,
+   "n": 5023
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99843,
+   "n": 36940
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.99096,
+   "n": 36387
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99448,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99715,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00122,
+   "n": 36366
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.99857,
+   "n": 42009
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.99036,
+   "n": 41410
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99413,
+   "n": 41389
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99677,
+   "n": 41389
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00154,
+   "n": 41389
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99489,
+   "n": 6069
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.87648,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.91464,
+   "n": 5994
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.9696,
+   "n": 5994
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.87232,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.90175,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.15047,
+   "n": 5994
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02059,
+   "n": 5994
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98763,
+   "n": 36940
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98717,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99606,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99744,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98109,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.9903,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.34484,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00082,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98865,
+   "n": 43009
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97146,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98475,
+   "n": 42156
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99358,
+   "n": 42156
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96566,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97774,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.31785,
+   "n": 42156
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00356,
+   "n": 42156
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99507,
+   "n": 5069
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96894,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98429,
+   "n": 5005
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98615,
+   "n": 5005
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96436,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97432,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.05642,
+   "n": 5005
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00207,
+   "n": 5005
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98763,
+   "n": 36940
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98717,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99606,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99744,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98109,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.9903,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.34484,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00082,
+   "n": 36162
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98853,
+   "n": 42009
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98496,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99466,
+   "n": 41167
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99611,
+   "n": 41167
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97906,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98836,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.31067,
+   "n": 41167
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00097,
+   "n": 41167
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99077,
+   "n": 6069
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.84904,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.90238,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.96197,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.84738,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.86717,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.18429,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02898,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98112,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99408,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99765,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97744,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98879,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.31621,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00079,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98556,
+   "n": 43009
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96238,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98135,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.9927,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.95899,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97153,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.2979,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.0047,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99033,
+   "n": 5069
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96397,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98448,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98665,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96217,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.96934,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.06311,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00248,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98112,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99408,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99765,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97744,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98879,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.31621,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00079,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98538,
+   "n": 42009
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97904,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99294,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99635,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97559,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98643,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.28624,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.7.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00099,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99077,
+   "n": 6069
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.86766,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.91152,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.96921,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.86617,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.88529,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.1604,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02613,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98824,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99762,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99864,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98549,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.99002,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.3299,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00079,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98556,
+   "n": 43009
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97113,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98567,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99455,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96856,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97517,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.30638,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00431,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99033,
+   "n": 5069
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9781,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.99203,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.99265,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97671,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98168,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.04439,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00176,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98824,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99762,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99864,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98549,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.99002,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.3299,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00079,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98538,
+   "n": 42009
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98701,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99696,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99793,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98442,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98901,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.29609,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00091,
+   "n": 41094
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.98534,
+   "n": 6069
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.85087,
+   "n": 6015
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.9009,
+   "n": 5947
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.95927,
+   "n": 5947
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.84638,
+   "n": 6015
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.85968,
+   "n": 6015
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.19274,
+   "n": 5906
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.03407,
+   "n": 5947
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98119,
+   "n": 36940
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98335,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99628,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99699,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97727,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98046,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.2193,
+   "n": 35785
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00103,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98177,
+   "n": 43009
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96455,
+   "n": 42402
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98305,
+   "n": 41974
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99176,
+   "n": 41974
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.9587,
+   "n": 42402
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.96333,
+   "n": 42402
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.21562,
+   "n": 41691
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00561,
+   "n": 41974
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.98422,
+   "n": 5069
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96715,
+   "n": 5023
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98889,
+   "n": 4961
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98952,
+   "n": 4961
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96217,
+   "n": 5023
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.96516,
+   "n": 5023
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.05111,
+   "n": 4928
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00249,
+   "n": 4961
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98119,
+   "n": 36940
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98335,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99628,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99699,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97727,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98046,
+   "n": 36387
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.2193,
+   "n": 35785
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00103,
+   "n": 36027
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98155,
+   "n": 42009
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98138,
+   "n": 41410
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99541,
+   "n": 40988
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99611,
+   "n": 40988
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97544,
+   "n": 41410
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.9786,
+   "n": 41410
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.1994,
+   "n": 40713
+  },
+  {
+   "tool": "longtr@1.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.0012,
+   "n": 40988
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99687,
+   "n": 6069
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.8803,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.91768,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.95596,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.8793,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.89875,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.32866,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.0301,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98814,
+   "n": 36940
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98505,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99391,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99463,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98214,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98631,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.49265,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00158,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98937,
+   "n": 43009
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97019,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98332,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98926,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96755,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97389,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.46987,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00554,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99704,
+   "n": 5069
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.94625,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.96368,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.9644,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.94545,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.94963,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.27879,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.01888,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98814,
+   "n": 36940
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98505,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99391,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99463,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98214,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98631,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.49265,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00158,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98922,
+   "n": 42009
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98034,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99033,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99105,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97769,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98186,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.4673,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00363,
+   "n": 41202
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99522,
+   "n": 6069
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.8276,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.86114,
+   "n": 5992
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.91751,
+   "n": 5992
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.81496,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.83259,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.32871,
+   "n": 5918
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.07007,
+   "n": 5992
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.92818,
+   "n": 36940
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9206,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99205,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.9951,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.86935,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.92255,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 1.37435,
+   "n": 33781
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00144,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.93764,
+   "n": 43009
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.90741,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.97285,
+   "n": 39927
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98372,
+   "n": 39927
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.86163,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.90979,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 1.22195,
+   "n": 39699
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.0115,
+   "n": 39927
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99448,
+   "n": 5069
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9564,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.9761,
+   "n": 5001
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.979,
+   "n": 5001
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.94406,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.95461,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.10995,
+   "n": 4959
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.0061,
+   "n": 5001
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.92818,
+   "n": 36940
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9206,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99205,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.9951,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.86935,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.92255,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 1.37435,
+   "n": 33781
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00144,
+   "n": 33935
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.93618,
+   "n": 42009
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.92495,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99005,
+   "n": 38936
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99308,
+   "n": 38936
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.87841,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.92644,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 1.21642,
+   "n": 38740
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00202,
+   "n": 38936
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99852,
+   "n": 6069
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.8798,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.91383,
+   "n": 6012
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.97027,
+   "n": 6012
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.87165,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.89643,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.16375,
+   "n": 6012
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02337,
+   "n": 6012
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99413,
+   "n": 36940
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97628,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.9843,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.98966,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.92036,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98879,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.76586,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00112,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.99475,
+   "n": 43009
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9626,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.97452,
+   "n": 42311
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98697,
+   "n": 42311
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.91345,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97569,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.68228,
+   "n": 42311
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00421,
+   "n": 42311
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99862,
+   "n": 5069
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97969,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98681,
+   "n": 5020
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.9899,
+   "n": 5020
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97034,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97989,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.06245,
+   "n": 5020
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00247,
+   "n": 5020
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99413,
+   "n": 36940
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97628,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.9843,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.98966,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.92036,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98879,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.76586,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00112,
+   "n": 36299
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.99467,
+   "n": 42009
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9767,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98459,
+   "n": 41319
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98969,
+   "n": 41319
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.92642,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98771,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.68255,
+   "n": 41319
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00128,
+   "n": 41319
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99077,
+   "n": 6069
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.85403,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.90402,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.96249,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.83674,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.86401,
+   "n": 6015
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.19153,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.03001,
+   "n": 5975
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98368,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99539,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99771,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.89164,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98851,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.4643,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00086,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98556,
+   "n": 43009
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96528,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.9827,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99282,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.88385,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97085,
+   "n": 42402
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.42644,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00491,
+   "n": 42081
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99033,
+   "n": 5069
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97014,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98727,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98903,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.95182,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.96596,
+   "n": 5023
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.06591,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00197,
+   "n": 4988
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.9847,
+   "n": 36940
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98368,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99539,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99771,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.89164,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98851,
+   "n": 36387
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.4643,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00086,
+   "n": 36106
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98538,
+   "n": 42009
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98203,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99442,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99668,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.89894,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98578,
+   "n": 41410
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.41712,
+   "n": 41094
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00099,
+   "n": 41094
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99687,
+   "n": 6069
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.8803,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.91768,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.95596,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.8793,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.89875,
+   "n": 6015
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.32866,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.0301,
+   "n": 6004
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98814,
+   "n": 36940
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98505,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99391,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99463,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98214,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98631,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.49265,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00158,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98937,
+   "n": 43009
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.97019,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98332,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98926,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.96755,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97389,
+   "n": 42402
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.46987,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00554,
+   "n": 42192
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99704,
+   "n": 5069
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.94625,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.96368,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.9644,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.94545,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.94963,
+   "n": 5023
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.27879,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.01888,
+   "n": 5014
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.98814,
+   "n": 36940
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98505,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99391,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99463,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.98214,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98631,
+   "n": 36387
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.49265,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00158,
+   "n": 36188
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.98922,
+   "n": 42009
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.98034,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.99033,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99105,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.97769,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.98186,
+   "n": 41410
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.4673,
+   "n": 41202
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00363,
+   "n": 41202
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.9967,
+   "n": 6069
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.60964,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.66896,
+   "n": 6000
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.75282,
+   "n": 6000
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.56758,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.59651,
+   "n": 6015
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 1.64417,
+   "n": 6000
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.13991,
+   "n": 6000
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99469,
+   "n": 36940
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.72581,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.75834,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.82486,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.70767,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.86674,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 5.0122,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00777,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.99498,
+   "n": 43009
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.70933,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.74595,
+   "n": 42271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.81487,
+   "n": 42271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.6878,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.8284,
+   "n": 42402
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 4.54499,
+   "n": 42271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.0261,
+   "n": 42271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.99665,
+   "n": 5069
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.70774,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.75842,
+   "n": 5010
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.81533,
+   "n": 5010
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.65837,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.68943,
+   "n": 5023
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 1.16092,
+   "n": 5010
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.05598,
+   "n": 5010
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.99469,
+   "n": 36940
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.72581,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.75834,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.82486,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.70767,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.86674,
+   "n": 36387
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 5.0122,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00777,
+   "n": 36271
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.99493,
+   "n": 42009
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.72362,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.75835,
+   "n": 41281
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.82373,
+   "n": 41281
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.70169,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.84523,
+   "n": 41410
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 4.55634,
+   "n": 41281
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.01347,
+   "n": 41281
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.95749,
+   "n": 6069
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.7995,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.86309,
+   "n": 5765
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.92133,
+   "n": 5765
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.78736,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.80133,
+   "n": 6015
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.30935,
+   "n": 5690
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.06765,
+   "n": 5765
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.65393,
+   "n": 36940
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.64875,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.98946,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99473,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.62135,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.65141,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.74904,
+   "n": 23898
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00111,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.69676,
+   "n": 43009
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.67013,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.96555,
+   "n": 29747
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.98084,
+   "n": 29747
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.6449,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.67268,
+   "n": 42402
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.66643,
+   "n": 29588
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.0137,
+   "n": 29747
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.95305,
+   "n": 5069
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.92196,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.97905,
+   "n": 4793
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98315,
+   "n": 4793
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.91121,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.91818,
+   "n": 5023
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.06509,
+   "n": 4751
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.00356,
+   "n": 4793
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.65393,
+   "n": 36940
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.64875,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.98946,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99473,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.62135,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.65141,
+   "n": 36387
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.74904,
+   "n": 23898
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.00111,
+   "n": 23982
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.69002,
+   "n": 42009
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.68189,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98777,
+   "n": 28775
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99285,
+   "n": 28775
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.65651,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.68377,
+   "n": 41410
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.63849,
+   "n": 28649
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00151,
+   "n": 28775
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.97594,
+   "n": 6069
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.84589,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.90514,
+   "n": 5879
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.96809,
+   "n": 5879
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.83824,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.87016,
+   "n": 6015
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.1709,
+   "n": 5879
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.02356,
+   "n": 5879
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.97477,
+   "n": 36940
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96628,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99009,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99395,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.9092,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97496,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.45265,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.001,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.97494,
+   "n": 43009
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.9492,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.97836,
+   "n": 41536
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99038,
+   "n": 41536
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.89913,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.9601,
+   "n": 42402
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.41373,
+   "n": 41536
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "all_loci",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00412,
+   "n": 41536
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "call_rate",
+   "value": 0.98461,
+   "n": 5069
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96078,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_exact",
+   "value": 0.98547,
+   "n": 4951
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_within_1bp",
+   "value": 0.98787,
+   "n": 4951
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.95182,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.96436,
+   "n": 5023
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "mean_edit_distance",
+   "value": 0.06555,
+   "n": 4951
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "str",
+   "metric": "allele_gross_error",
+   "value": 0.0022,
+   "n": 4951
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "call_rate",
+   "value": 0.97477,
+   "n": 36940
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96628,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_exact",
+   "value": 0.99009,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_within_1bp",
+   "value": 0.99395,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.9092,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97496,
+   "n": 36387
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "mean_edit_distance",
+   "value": 0.45265,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "long",
+   "metric": "allele_gross_error",
+   "value": 0.001,
+   "n": 35657
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "call_rate",
+   "value": 0.97596,
+   "n": 42009
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "exact_of_truth_loci",
+   "value": 0.96561,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_exact",
+   "value": 0.98954,
+   "n": 40608
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_within_1bp",
+   "value": 0.99323,
+   "n": 40608
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_exact_of_truth_loci",
+   "value": 0.91437,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "seq_close_of_truth_loci",
+   "value": 0.97368,
+   "n": 41410
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "mean_edit_distance",
+   "value": 0.40667,
+   "n": 40608
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "mode": "default",
+   "analysis": "no_homopolymers",
+   "class": "all",
+   "metric": "allele_gross_error",
+   "value": 0.00114,
+   "n": 40608
+  }
+ ],
+ "timing": {
+  "scope": "chr20 of HG002, one thread, three repetitions, one laptop (several sessions, same protocol)",
+  "runs": [
+   {
+    "tool": "atarva@0.10.0",
+    "reps": 3,
+    "wall_s": [
+     112.4,
+     100.7,
+     99.8
+    ],
+    "median_s": 100.7,
+    "spread": 1.126
+   },
+   {
+    "tool": "atarva@0.5.0",
+    "reps": 3,
+    "wall_s": [
+     253.4,
+     237.0,
+     237.0
+    ],
+    "median_s": 237.0,
+    "spread": 1.069
+   },
+   {
+    "tool": "atarva@0.7.1",
+    "reps": 3,
+    "wall_s": [
+     173.1,
+     169.7,
+     167.1
+    ],
+    "median_s": 169.7,
+    "spread": 1.036
+   },
+   {
+    "tool": "inquistr@0.33.0",
+    "reps": 3,
+    "wall_s": [
+     22.6,
+     24.2,
+     22.8
+    ],
+    "median_s": 22.8,
+    "spread": 1.071
+   },
+   {
+    "tool": "longtr@1.2",
+    "reps": 3,
+    "wall_s": [
+     45.2,
+     45.4,
+     45.2
+    ],
+    "median_s": 45.2,
+    "spread": 1.004
+   },
+   {
+    "tool": "mahimahi@1.0.0",
+    "reps": 3,
+    "wall_s": [
+     1456.4,
+     1441.8,
+     1450.9
+    ],
+    "median_s": 1450.9,
+    "spread": 1.01
+   },
+   {
+    "tool": "medaka@2.1.1",
+    "reps": 3,
+    "wall_s": [
+     278.8,
+     291.4,
+     282.8
+    ],
+    "median_s": 282.8,
+    "spread": 1.045
+   },
+   {
+    "tool": "medaka@2.2.2",
+    "reps": 3,
+    "wall_s": [
+     62.0,
+     59.6,
+     60.2
+    ],
+    "median_s": 60.2,
+    "spread": 1.04
+   },
+   {
+    "tool": "strdust@0.16.0",
+    "reps": 3,
+    "wall_s": [
+     497.1,
+     507.3,
+     527.4
+    ],
+    "median_s": 507.3,
+    "spread": 1.061
+   },
+   {
+    "tool": "strdust@1.6.0",
+    "reps": 3,
+    "wall_s": [
+     24.0,
+     23.0,
+     22.6
+    ],
+    "median_s": 23.0,
+    "spread": 1.062
+   },
+   {
+    "tool": "strkit@0.24.2",
+    "reps": 3,
+    "wall_s": [
+     62.0,
+     62.4,
+     63.5
+    ],
+    "median_s": 62.4,
+    "spread": 1.024
+   },
+   {
+    "tool": "strkit@0.25.0",
+    "reps": 3,
+    "wall_s": [
+     91.0,
+     88.6,
+     89.5
+    ],
+    "median_s": 89.5,
+    "spread": 1.027
+   },
+   {
+    "tool": "vamos@3.0.5",
+    "reps": 3,
+    "wall_s": [
+     30.1,
+     27.1,
+     27.1
+    ],
+    "median_s": 27.1,
+    "spread": 1.111
+   },
+   {
+    "tool": "vamos@3.1.1",
+    "reps": 3,
+    "wall_s": [
+     24.7,
+     24.6,
+     25.1
+    ],
+    "median_s": 24.7,
+    "spread": 1.02
+   }
+  ]
+ },
+ "determinism": [
+  {
+   "tool": "atarva@0.7.1",
+   "reps": 3,
+   "loci": 991,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "inquistr@0.33.0",
+   "reps": 3,
+   "loci": 992,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "longtr@1.2",
+   "reps": 3,
+   "loci": 989,
+   "record_identical": 0.9989888776541962,
+   "loci_length_differs": 1,
+   "max_len_diff": 2,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "mahimahi@1.0.0",
+   "reps": 3,
+   "loci": 975,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "medaka@2.2.2",
+   "reps": 3,
+   "loci": 990,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "strkit@0.25.0",
+   "reps": 3,
+   "loci": 930,
+   "record_identical": 0.9548387096774194,
+   "loci_length_differs": 7,
+   "max_len_diff": 6,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "vamos@3.1.1",
+   "reps": 3,
+   "loci": 991,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": false
+  },
+  {
+   "tool": "atarva@0.5.0",
+   "reps": 3,
+   "loci": 991,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "medaka@2.1.1",
+   "reps": 3,
+   "loci": 990,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "strdust@0.16.0",
+   "reps": 3,
+   "loci": 992,
+   "record_identical": 0.7580645161290323,
+   "loci_length_differs": 219,
+   "max_len_diff": 149,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "strkit@0.24.2",
+   "reps": 3,
+   "loci": 679,
+   "record_identical": 0.9543446244477173,
+   "loci_length_differs": 5,
+   "max_len_diff": 5,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "vamos@3.0.5",
+   "reps": 3,
+   "loci": 975,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": false
+  },
+  {
+   "tool": "strdust@1.6.0",
+   "reps": 3,
+   "loci": 992,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  },
+  {
+   "tool": "atarva@0.10.0",
+   "reps": 3,
+   "loci": 991,
+   "record_identical": 1.0,
+   "loci_length_differs": 0,
+   "max_len_diff": null,
+   "lengths_assessed": true
+  }
+ ],
+ "pathogenic": {
+  "scope": "27 samples of the Stevanovski 2022 panel (ONT adaptive sampling, R9), one known pathogenic expansion each, aligned by us; the truth is the molecular size (Southern blot or repeat-primed PCR), not an assembly",
+  "rule": "A molecular allele counts as matched if any called allele is within the tolerance of its size (or beyond a bound for lower/upper-bound sizes); a locus the tool does not report counts as wrong; the same loci and alleles are the denominator for every tool",
+  "rows": [
+   {
+    "tool": "atarva@0.10.0",
+    "label": "ATaRVa",
+    "version": "0.10.0",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 27,
+    "within_25": 31,
+    "latest": true
+   },
+   {
+    "tool": "atarva@0.5.0",
+    "label": "ATaRVa",
+    "version": "0.5.0",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 24,
+    "within_25": 29,
+    "latest": false
+   },
+   {
+    "tool": "atarva@0.7.1",
+    "label": "ATaRVa",
+    "version": "0.7.1",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 27,
+    "within_25": 30,
+    "latest": false
+   },
+   {
+    "tool": "longtr@1.2",
+    "label": "LongTR",
+    "version": "1.2",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 0,
+    "n_alleles": 41,
+    "within_10": 0,
+    "within_25": 0,
+    "latest": true
+   },
+   {
+    "tool": "strdust@0.16.0",
+    "label": "STRdust",
+    "version": "0.16.0",
+    "mode": "default",
+    "coi": true,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 28,
+    "within_25": 34,
+    "latest": false
+   },
+   {
+    "tool": "strdust@1.6.0",
+    "label": "STRdust",
+    "version": "1.6.0",
+    "mode": "default",
+    "coi": true,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 34,
+    "latest": true
+   },
+   {
+    "tool": "strkit@0.24.2",
+    "label": "STRkit",
+    "version": "0.24.2",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 21,
+    "n_alleles": 41,
+    "within_10": 15,
+    "within_25": 23,
+    "latest": false
+   },
+   {
+    "tool": "strkit@0.25.0",
+    "label": "STRkit",
+    "version": "0.25.0",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 21,
+    "n_alleles": 41,
+    "within_10": 17,
+    "within_25": 27,
+    "latest": true
+   },
+   {
+    "tool": "inquistr@0.33.0",
+    "label": "inquiSTR",
+    "version": "0.33.0",
+    "mode": "default",
+    "coi": true,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 35,
+    "latest": true
+   },
+   {
+    "tool": "mahimahi@1.0.0",
+    "label": "mahi-mahi",
+    "version": "1.0.0",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 36,
+    "latest": true
+   },
+   {
+    "tool": "medaka@2.1.1",
+    "label": "medaka tandem",
+    "version": "2.1.1",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 25,
+    "n_alleles": 41,
+    "within_10": 17,
+    "within_25": 22,
+    "latest": false
+   },
+   {
+    "tool": "medaka@2.2.2",
+    "label": "medaka tandem",
+    "version": "2.2.2",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 25,
+    "n_alleles": 41,
+    "within_10": 17,
+    "within_25": 22,
+    "latest": true
+   },
+   {
+    "tool": "vamos@2.1.7",
+    "label": "vamos",
+    "version": "2.1.7",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 19,
+    "within_25": 25,
+    "latest": false
+   },
+   {
+    "tool": "vamos@3.0.5",
+    "label": "vamos",
+    "version": "3.0.5",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 12,
+    "n_alleles": 41,
+    "within_10": 12,
+    "within_25": 13,
+    "latest": false
+   },
+   {
+    "tool": "vamos@3.1.1",
+    "label": "vamos",
+    "version": "3.1.1",
+    "mode": "default",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 23,
+    "within_25": 28,
+    "latest": true
+   },
+   {
+    "tool": "atarva@0.10.0",
+    "label": "ATaRVa",
+    "version": "0.10.0",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 26,
+    "n_alleles": 41,
+    "within_10": 28,
+    "within_25": 32,
+    "latest": true
+   },
+   {
+    "tool": "atarva@0.5.0",
+    "label": "ATaRVa",
+    "version": "0.5.0",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 26,
+    "within_25": 31,
+    "latest": false
+   },
+   {
+    "tool": "atarva@0.7.1",
+    "label": "ATaRVa",
+    "version": "0.7.1",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 26,
+    "n_alleles": 41,
+    "within_10": 28,
+    "within_25": 31,
+    "latest": false
+   },
+   {
+    "tool": "longtr@1.2",
+    "label": "LongTR",
+    "version": "1.2",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 25,
+    "within_25": 33,
+    "latest": true
+   },
+   {
+    "tool": "strdust@0.16.0",
+    "label": "STRdust",
+    "version": "0.16.0",
+    "mode": "sensitive",
+    "coi": true,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 28,
+    "within_25": 34,
+    "latest": false
+   },
+   {
+    "tool": "strdust@1.6.0",
+    "label": "STRdust",
+    "version": "1.6.0",
+    "mode": "sensitive",
+    "coi": true,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 34,
+    "latest": true
+   },
+   {
+    "tool": "strkit@0.24.2",
+    "label": "STRkit",
+    "version": "0.24.2",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 23,
+    "n_alleles": 41,
+    "within_10": 17,
+    "within_25": 24,
+    "latest": false
+   },
+   {
+    "tool": "strkit@0.25.0",
+    "label": "STRkit",
+    "version": "0.25.0",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 23,
+    "n_alleles": 41,
+    "within_10": 18,
+    "within_25": 27,
+    "latest": true
+   },
+   {
+    "tool": "inquistr@0.33.0",
+    "label": "inquiSTR",
+    "version": "0.33.0",
+    "mode": "sensitive",
+    "coi": true,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 35,
+    "latest": true
+   },
+   {
+    "tool": "mahimahi@1.0.0",
+    "label": "mahi-mahi",
+    "version": "1.0.0",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 31,
+    "within_25": 36,
+    "latest": true
+   },
+   {
+    "tool": "medaka@2.1.1",
+    "label": "medaka tandem",
+    "version": "2.1.1",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 19,
+    "within_25": 24,
+    "latest": false
+   },
+   {
+    "tool": "medaka@2.2.2",
+    "label": "medaka tandem",
+    "version": "2.2.2",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 19,
+    "within_25": 24,
+    "latest": true
+   },
+   {
+    "tool": "vamos@2.1.7",
+    "label": "vamos",
+    "version": "2.1.7",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 19,
+    "within_25": 25,
+    "latest": false
+   },
+   {
+    "tool": "vamos@3.0.5",
+    "label": "vamos",
+    "version": "3.0.5",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": true,
+    "n_loci": 27,
+    "n_called": 12,
+    "n_alleles": 41,
+    "within_10": 12,
+    "within_25": 13,
+    "latest": false
+   },
+   {
+    "tool": "vamos@3.1.1",
+    "label": "vamos",
+    "version": "3.1.1",
+    "mode": "sensitive",
+    "coi": false,
+    "legacy": false,
+    "paper_version": false,
+    "n_loci": 27,
+    "n_called": 27,
+    "n_alleles": 41,
+    "within_10": 23,
+    "within_25": 28,
+    "latest": true
+   }
+  ]
+ },
+ "notes": []
+}
