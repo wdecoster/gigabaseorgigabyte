@@ -16,3 +16,11 @@
 .content details[open] summary { margin-bottom: 0.6em; }
 .content details > :last-child { margin-bottom: 0.4em; }
 </style>
+
+{{ if or (eq .Section "trbench") .Params.underlinelinks }}
+<style>
+/* links on the benchmark pages must be recognisable without hovering */
+.content a, .trb a, .trb-banner a, .trb-note a { color: #5ad6c0; text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+.content a:hover, .trb a:hover, .trb-banner a:hover, .trb-note a:hover { color: #9af0df; text-decoration-thickness: 2px; }
+</style>
+{{ end }}

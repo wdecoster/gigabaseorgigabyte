@@ -1,0 +1,19 @@
+{{- /* determinism note from the latest benchmark report: only the current release of each tool */ -}}
+{{- $ids := slice -}}
+{{- range $k, $_ := hugo.Data.trbench.reports -}}{{- $ids = $ids | append $k -}}{{- end -}}
+{{- $r := index hugo.Data.trbench.reports (index (sort $ids "value" "desc") 0) -}}
+{{- $tools := dict -}}
+{{- range $r.tools -}}{{- $tools = merge $tools (dict .key .) -}}{{- end -}}
+{{- $same := slice -}}{{- $diff := slice -}}
+{{- range $r.determinism -}}
+  {{- $t := index $tools .tool -}}
+  {{- if and $t $t.latest (not $t.legacy) -}}
+    {{- $n := printf "%s %s" $t.label $t.version -}}
+    {{- if ge .record_identical 1.0 -}}{{- $same = $same | append $n -}}
+    {{- else if .lengths_assessed -}}
+      {{- $diff = $diff | append (printf "%s changed the allele lengths at %.0f of %.0f loci (%.1f%%)%s" $n .loci_length_differs .loci (mul (div (float .loci_length_differs) (float .loci)) 100) (cond (gt .max_len_diff 0) (printf ", by up to %.0f bp" .max_len_diff) "")) -}}
+    {{- else -}}{{- $diff = $diff | append (printf "%s differed at the record level" $n) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $same -}}The VCF records were identical in all three runs for {{ delimit $same ", " " and " }}. {{ end -}}
+{{- if $diff -}}Some tools are not deterministic and give different genotypes when repeated: {{ delimit $diff "; " }}.{{ end -}}

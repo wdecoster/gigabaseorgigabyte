@@ -88,6 +88,11 @@ expiryDate = ["expiryDate"]
     weight = 10
 
   [[menu.main]]
+    name = "TR benchmark"
+    url = "trbench/"
+    weight = 15
+
+  [[menu.main]]
     name = "About"
     url = "about/"
     weight = 20

@@ -1,0 +1,52 @@
+{{ define "header" }}{{ partial "header.html" . }}{{ end }}
+{{ define "main" }}
+{{- $ids := slice -}}
+{{- range $k, $_ := hugo.Data.trbench.reports -}}{{- $ids = $ids | append $k -}}{{- end -}}
+{{- $latest := index (sort $ids "value" "desc") 0 -}}
+{{- $report := index hugo.Data.trbench.reports $latest -}}
+<main class="site-main section-inner thin trb">
+	<h1>{{ .Title }}</h1>
+	<nav class="trb-nav"><a href="{{ "trbench/" | relURL }}">Latest</a><a href="{{ "trbench/methods/" | relURL }}">Methods and definitions</a></nav>
+	{{ partial "trbench/banner.html" . }}
+	<div class="content">{{ .Content }}</div>
+	{{ with $report.notes }}<ul class="trb-note">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+
+	<h2 id="accuracy">Accuracy</h2>
+	<p class="trb-note">Report <b>{{ $report.report_id }}</b>. Each tool was compared with the T2T HG002 assembly at the catalog loci. Within a column a darker green is better, comparing tools across a column. An empty cell means the measure does not exist for that tool (inquiSTR and mahi-mahi write allele lengths only, not sequences). Hover a cell for more details.</p>
+	<div class="trb-controls" id="trb-controls"></div>
+	<div class="trb-chart" id="trb-heatmap"></div>
+	<div class="trb-legend" id="trb-heat-legend"></div>
+	<details class="trb-note"><summary>What the columns mean</summary><div id="trb-glossary"></div></details>
+
+	<h2 id="speed">Accuracy against speed</h2>
+	<p class="trb-note"><b>Accuracy against speed.</b> Horizontal: the median wall time of three single-thread runs on chr20 of HG002 on one laptop (seconds, on a logarithmic axis). Vertical (first plot): the share of truth loci where both alleles have exactly the assembly <b>length</b>.</p>
+	<div class="trb-chart" id="trb-scatter"></div>
+	<p class="trb-note" id="trb-scatter-note"></p>
+	<p class="trb-note"><b>One thread.</b> All times are for one thread. LongTR has no multithreading (its authors suggest running chromosomes or split catalogs in parallel instead), while the other tools can use several threads. How much they gain is not measured here, and depends on how each tool splits its work.</p>
+	<p class="trb-note"><b>Same, at the sequence level.</b> Vertical: the share of truth loci where both allele <b>sequences</b> are exactly the assembly sequence. Only tools that write allele sequences take part.</p>
+	<div class="trb-chart" id="trb-scatter-seq"></div>
+	<p class="trb-note" id="trb-scatter-seq-note"></p>
+	<details id="trb-timing-details"><summary>Show the three repetitions behind each median</summary>
+	<p class="trb-note"><b>The three repetitions behind each median</b> (again a logarithmic axis). Dots that lie close together mean that the timing is reproducible.</p>
+	<div class="trb-chart" id="trb-timing"></div>
+	</details>
+
+	{{ with $report.pathogenic }}
+	<h2 id="pathogenic">Known pathogenic expansions</h2>
+	<p class="trb-note">How well do the tools find pathogenic alleles? These results use different data than above. This panel is 27 samples from <a href="https://doi.org/10.1126/sciadv.abm5386">Stevanovski et al. 2022</a> (adaptive sampling data of disease loci, R9 chemistry). Each sample carries one known expansion whose allele size was measured in the lab (Southern blot or repeat-primed PCR). <b>Genotype</b> is the share of the 27 samples where the tool reports any genotype at that locus. <b>Size within</b> counts the allele sizes (41 in total; a sample can have one or two) for which a called allele lies within 10 % (25 %) of the measured size, or beyond the bound when the lab only gave a lower or upper bound. A sample without a genotype counts as not matched. Each measure is shown for the <b>default</b> setting and for the <b>sensitive</b> one (minimum read support 1). Lab sizes are coarse for large expansions, so a difference of a few alleles is not a ranking. </p>
+	<div class="trb-chart" id="trb-pathogenic"></div>
+	<div class="trb-legend" id="trb-path-legend"></div>
+	<p class="trb-note" id="trb-path-note"></p>
+	{{ end }}
+
+	<h2 id="versions">What was run</h2>
+	<div id="trb-tools"></div>
+	<p class="trb-note">Pipeline commit <code>{{ $report.benchmark.commit }}</code> of <a href="{{ $report.benchmark.repo }}">TR-Benchmarking</a>. Everything done to get a tool to run is listed in <a href="https://github.com/wdecoster/TR-Benchmarking/blob/main/docs/ADAPTATIONS.md">ADAPTATIONS.md</a>.</p>
+</main>
+<script type="application/json" id="trb-report">{{ $report | jsonify | safeJS }}</script>
+<script src="{{ "js/vendor/d3.min.js" | relURL }}"></script>
+<script src="{{ "js/vendor/plot.umd.min.js" | relURL }}"></script>
+{{ $js := resources.Get "js/trbench.js" | minify | fingerprint }}
+<script src="{{ $js.Permalink }}" {{ printf "integrity=%q" $js.Data.Integrity | safeHTMLAttr }} defer></script>
+{{ end }}
+{{ define "footer" }}<footer id="site-footer" class="section-inner thin">{{ partial "footer.html" . }}</footer>{{ end }}
