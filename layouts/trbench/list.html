@@ -20,12 +20,12 @@
 
 	<h2 id="speed">Accuracy against speed</h2>
 	<p class="trb-note"><b>Accuracy against speed.</b> Horizontal: the median wall time of three single-thread runs on chr20 of HG002 on one laptop (seconds, on a logarithmic axis). Vertical (first plot): the share of truth loci where both alleles have exactly the assembly <b>length</b>.</p>
-	<div class="trb-chart" id="trb-scatter"></div>
-	<p class="trb-note" id="trb-scatter-note"></p>
 	<p class="trb-note"><b>One thread.</b> All times are for one thread. LongTR has no multithreading (its authors suggest running chromosomes or split catalogs in parallel instead), while the other tools can use several threads. How much they gain is not measured here, and depends on how each tool splits its work.</p>
+	<p class="trb-note" id="trb-scatter-note"></p>
+	<div class="trb-chart" id="trb-scatter"></div>
 	<p class="trb-note"><b>Same, at the sequence level.</b> Vertical: the share of truth loci where both allele <b>sequences</b> are exactly the assembly sequence. Only tools that write allele sequences take part.</p>
-	<div class="trb-chart" id="trb-scatter-seq"></div>
 	<p class="trb-note" id="trb-scatter-seq-note"></p>
+	<div class="trb-chart" id="trb-scatter-seq"></div>
 	<details id="trb-timing-details"><summary>Show the three repetitions behind each median</summary>
 	<p class="trb-note"><b>The three repetitions behind each median</b> (again a logarithmic axis). Dots that lie close together mean that the timing is reproducible.</p>
 	<div class="trb-chart" id="trb-timing"></div>
