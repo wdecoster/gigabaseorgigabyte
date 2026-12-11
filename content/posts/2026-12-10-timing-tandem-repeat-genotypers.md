@@ -1,5 +1,5 @@
 ---
-title: "Timing tandem repeat genotypers: laptop or server, and who can use more cores?"
+title: "Timing tandem repeat genotypers on laptop and server?"
 date: 2026-12-10T12:00:00+01:00
 draft: false
 underlinelinks: true
